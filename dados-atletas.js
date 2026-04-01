@@ -13,16 +13,16 @@ class Atleta {
         } else if (this.idade <= 13) {
             return this.categoria = "Juvenil";
         } else if (this.idade <= 15) {
-            return this.categoria = "Intermediária";
-        } else if (this.idade <= 16) {
+            return this.categoria = "Intermediário";
+        } else if (this.idade <= 30) {
             return this.categoria = "Adulto";
         } else {
-            return "Sem categoria"
+            return this.categoria = "Sem categoria";
         }
     }
     calculaIMC() {
-        this.imc = this.peso / (this.altura * this.altura)
-        return this.imc
+        this.imc = this.peso / (this.altura * this.altura);
+        return this.imc;
     }
     calculaMediaValida() {
         this.notasOrdenadas = this.notas.slice().sort((a, b) => a - b);
@@ -30,10 +30,10 @@ class Atleta {
 
         this.soma = 0;
         this.notasValidas.forEach(nota => {
-            soma += nota;
+            this.soma += nota;
         });
 
-        return soma / notasValidas.length;
+        return this.soma / notasValidas.length;
     }
     obtemNomeAtleta() {
         return this.nome;
