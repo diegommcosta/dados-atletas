@@ -25,35 +25,35 @@ class Atleta {
         return this.imc
     }
     calculaMediaValida() {
-        let notasOrdenadas = notas.slice().sort((a, b) => a - b);
-        let notasValidas = notasOrdenadas.slice(1, notas.length - 1);
+        this.notasOrdenadas = this.notas.slice().sort((a, b) => a - b);
+        this.notasValidas = this.notasOrdenadas.slice(1, this.notas.length - 1);
 
-        let soma = 0;
-        notasValidas.forEach(nota => {
+        this.soma = 0;
+        this.notasValidas.forEach(nota => {
             soma += nota;
         });
 
         return soma / notasValidas.length;
     }
     obtemNomeAtleta() {
-
+        return this.nome;
     }
     obtemIdadeAtleta() {
-
+        return this.idade;
     }
     obtemPesoAtleta() {
-
+        return this.peso;
     }
     obtemNotasAtleta() {
-
+        return this.notas;
     }
     obtemCategoria() {
-
+        return this.calculaCategoria();
     }
     obtemIMC() {
-
+        return this.calculaIMC();
     }
     obtemMediaValida() {
-
+        return this.calculaMediaValida();
     }
 }
