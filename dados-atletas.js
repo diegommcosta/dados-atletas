@@ -21,7 +21,8 @@ class Atleta {
         }
     }
     calculaIMC() {
-
+        this.imc = this.peso / (this.altura * this.altura)
+        return this.imc
     }
     calculaMediaValida() {
 
