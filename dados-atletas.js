@@ -25,7 +25,15 @@ class Atleta {
         return this.imc
     }
     calculaMediaValida() {
+        let notasOrdenadas = notas.slice().sort((a, b) => a - b);
+        let notasValidas = notasOrdenadas.slice(1, notas.length - 1);
 
+        let soma = 0;
+        notasValidas.forEach(nota => {
+            soma += nota;
+        });
+
+        return soma / notasValidas.length;
     }
     obtemNomeAtleta() {
 
