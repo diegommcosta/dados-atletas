@@ -33,7 +33,7 @@ class Atleta {
             this.soma += nota;
         });
 
-        return this.soma / notasValidas.length;
+        return this.soma / this.notasValidas.length;
     }
     obtemNomeAtleta() {
         return this.nome;
@@ -68,4 +68,4 @@ console.log("Altura: " + atleta.altura);
 console.log("Notas: " + atleta.obtemNotasAtleta());
 console.log("Categoria: " + atleta.obtemCategoria());
 console.log("IMC: " + atleta.obtemIMC());
-console.log("IMédia válidaMC: " + atleta.obtemMediaValida());
+console.log("Média válida: " + atleta.obtemMediaValida());
